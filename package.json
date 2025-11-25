@@ -1,0 +1,29 @@
+{
+  "name": "ejercicio_render_express_pug",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlgomezro-spec/ejercicio_express_pug.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/carlgomezro-spec/ejercicio_express_pug"
+  },
+  "dependencies": {
+    "cowsay": "^1.6.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.11",
+    "pg": "^8.16.3",
+    "pug": "^3.0.3"
+  }
+}
